@@ -1,0 +1,34 @@
+{
+  "source_sha256": "5e93fd0d621574492a1a65969233bd21de1f343bbabf12d48e2590c6ec47c0a0",
+  "raw_rows": 368,
+  "source_columns": 60,
+  "raw_missing_cells": 0,
+  "exact_duplicate_rows_removed": 214,
+  "duplicates_after_text_cleanup_removed": 214,
+  "unique_rows": 154,
+  "unique_lab_profiles": 48,
+  "lab_groups_with_conflicting_recorded_outcomes": 19,
+  "family_history_alias_verified": true,
+  "continuous_features_transformed": 24,
+  "categorical_features_encoded": 20,
+  "encoded_dimensions": 71,
+  "chosen_exploratory_k": 2,
+  "chosen_exploratory_scaler": "standard",
+  "chosen_exploratory_silhouette": 0.1197382627550501,
+  "cluster_sizes_lab_profiles": {
+    "1": 26,
+    "2": 22
+  },
+  "pca_two_component_variance": 0.33316157932041024,
+  "model_target": null,
+  "train_test_split": null,
+  "status": "Exploration only; full-data fitted transformations are not valid for predictive evaluation.",
+  "versions": {
+    "python": "3.14.5",
+    "pandas": "3.0.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.9"
+  }
+}
